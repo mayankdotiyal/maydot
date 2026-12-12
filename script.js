@@ -79,3 +79,45 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 });
+
+// LAST-UPDATED DATE — edit this one line whenever you update the site
+const LAST_UPDATED = 'December 2026';
+
+document.addEventListener('DOMContentLoaded', function () {
+  const stamp = document.getElementById('lastUpdated');
+  if (stamp) stamp.textContent = 'Last updated: ' + LAST_UPDATED;
+
+  // MOBILE / TABLET LAYOUT — the thermal controller and footer links move to the
+  // bottom of the page on small screens, and the nav becomes a collapsible menu.
+  const mq = window.matchMedia('(max-width: 1024px)');
+  const sidebar = document.querySelector('.sidebar');
+  const main = document.querySelector('.main-canvas');
+  const stage = document.querySelector('.telemetry-stage');
+  const footer = document.querySelector('.sidebar-footer');
+
+  if (sidebar && main && stage && footer) {
+    const stageHome = stage.parentElement;
+    const footerHome = footer.parentElement;
+    const place = function () {
+      if (mq.matches) {
+        main.appendChild(stage);
+        main.appendChild(footer);
+      } else {
+        stageHome.appendChild(stage);
+        footerHome.appendChild(footer);
+      }
+    };
+    place();
+    if (mq.addEventListener) { mq.addEventListener('change', place); }
+    else if (mq.addListener) { mq.addListener(place); }
+  }
+
+  const menuBtn = document.getElementById('menuBtn');
+  const navMenu = document.getElementById('navMenu');
+  if (menuBtn && navMenu) {
+    menuBtn.addEventListener('click', function () {
+      const open = navMenu.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+});
