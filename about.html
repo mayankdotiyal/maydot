@@ -22,7 +22,21 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
+<style>
+  /* About page intro: bio text on the left, photo on the right */
+  .about-intro { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 48px; align-items: start; }
+  .about-text .hero-sub + .hero-sub { margin-top: 16px; }
+  .about-photo { margin: 0; }
+  .about-photo img {
+    display: block; width: 100%; height: auto; border-radius: 18px;
+    border: 1px solid var(--border-highlight); box-shadow: var(--shadow);
+  }
+  @media (max-width: 900px) {
+    .about-intro { grid-template-columns: 1fr; gap: 28px; }
+    .about-photo { order: -1; max-width: 260px; }
+  }
+</style>
 </head>
 <body data-phase="semiconductor">
 <script>
@@ -142,18 +156,26 @@
 
     <span class="eyebrow">Academic Lineage</span>
     <h1 class="page-title">About</h1>
-    <p class="hero-sub">
-      I am a Postdoctoral Researcher at the Research Institute for Electronic Science (RIES), Hokkaido University,
+    <div class="about-intro">
+      <div class="about-text">
+      <p class="hero-sub">
+         I am a Postdoctoral Researcher at the Research Institute for Electronic Science (RIES), Hokkaido University,
       working with Prof. Hiromichi Ohta. I completed my Ph.D. in Materials Engineering at Indian Institute of Technology (IIT) Gandhinagar under
       Prof. Emila Panda, where my doctoral work focused on chemical strain-induced structural and semiconductor-to-metal
       transitions in VO&#8322; thin films &mdash; combining RF magnetron sputtering with first-principles DFT (VASP) to
       understand and engineer dopant-driven phase transitions. Before that, my M.Tech thesis at National Institute of Technology (NIT) Hamirpur examined
       how surfactant chemistry controls nanoparticle size, strain, and optical defect states in Cr&#8322;O&#8323;.
-    </p>
-    <p class="hero-sub">
-      I grew up in Rishikesh, Uttarakhand, and completed my schooling at DSB International Public School, Rishikesh,
-      before moving on to engineering and materials research.
-    </p>
+      </p>
+      <p class="hero-sub">
+        I grew up in Rishikesh, Uttarakhand, and completed my schooling at DSB International Public School, Rishikesh,
+        before moving on to engineering and materials research.
+      </p>
+      </div>
+      <figure class="about-photo">
+        <img src="images/about-photo.jpg" width="900" height="1200"
+             alt="Mayank Dotiyal smiling in a green winter jacket and grey scarf, standing under a snow-covered tree">
+      </figure>
+    </div>
 
     <section id="credentials">
       <div class="section-head">
@@ -176,11 +198,10 @@
             Advised by <a href="https://portfolios.nith.ac.in/index.php?/nith/dr-vikram-verma354" target="_blank" rel="noopener" style="color:var(--accent); text-decoration:underline;">Prof. Vikram Verma</a></div>
           <span class="timeline-score">CPI: 8.68 / 10</span>
         </div>
-
         <div class="timeline-card">
           <span class="timeline-year">2013 &ndash; 2017</span>
           <h3>B.Tech., Mechanical Engineering</h3>
-          <div class="timeline-inst">Lovely Professional University, Punjab, India</div>
+          <div class="timeline-inst">Lovely Professional University, Punjab</div>
           <span class="timeline-score">CPI: 9.21 / 10</span>
         </div>
       </div>
