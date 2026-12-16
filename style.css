@@ -232,7 +232,8 @@
     transform: translateY(-4px); box-shadow: var(--shadow);
   }
   .bento-card.span-2 { grid-column: span 2; }
-  @media (max-width: 1100px) { .bento-card.span-2, .bento-card { grid-column: span 3; } }
+  .bento-card.span-3 { grid-column: span 3; }
+  @media (min-width: 1025px) and (max-width: 1100px) { .bento-card.span-2, .bento-card { grid-column: span 3; } }
 
   .bento-tag {
     font-family: var(--font-mono); font-size: 11px; color: var(--accent);
@@ -327,8 +328,8 @@
     .app-layout { flex-direction: column; }
     .sidebar { width: 100%; height: auto; position: relative; border-right: none; border-bottom: 1px solid var(--border); padding: 32px 24px; }
     .main-canvas { padding: 40px 24px; }
-    .bento-grid { grid-template-columns: 1fr; }
-    .bento-card.span-2 { grid-column: span 1; }
+    .bento-grid { grid-template-columns: minmax(0, 1fr); }
+    .bento-card, .bento-card.span-2, .bento-card.span-3 { grid-column: span 1; }
   }
 
   /* THEME TOGGLE — fixed top-right, persists via localStorage */
@@ -505,4 +506,11 @@
     .page-nav { flex-direction: column; }
     .page-nav-slot { flex: none; }
     .page-nav-link { width: 100%; max-width: 100%; }
+  }
+
+  /* Research cards on phones: a little tighter */
+  @media (max-width: 600px) {
+    .bento-grid { gap: 16px; }
+    .bento-card { padding: 24px; }
+    .bento-card h3 { font-size: 20px; }
   }

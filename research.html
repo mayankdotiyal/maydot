@@ -22,7 +22,19 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="style.css?v=13">
+<style>
+  /* Phones and tablets: the research cards stack in one full-width column */
+  @media (max-width: 1024px) {
+    .bento-grid { grid-template-columns: minmax(0, 1fr); }
+    .bento-card, .bento-card.span-2, .bento-card.span-3 { grid-column: 1 / -1; }
+  }
+  @media (max-width: 600px) {
+    .bento-grid { gap: 16px; }
+    .bento-card { padding: 24px; }
+    .bento-card h3 { font-size: 20px; }
+  }
+</style>
 </head>
 <body data-phase="semiconductor">
 <script>
