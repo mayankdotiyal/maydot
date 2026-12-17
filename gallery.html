@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=14">
 </head>
 <body data-phase="semiconductor">
 <script>
@@ -55,7 +55,7 @@
     <div>
       <div class="identity">
         <div class="status-pill"><span class="indicator"></span> Active Researcher</div>
-        <h1>Mayank Dotiyal</h1>
+        <div class="site-name">Mayank Dotiyal</div>
         <p>Postdoctoral Researcher at the <strong>Research Institute for Electronic Science (RIES), Hokkaido University</strong>. Specializing in vanadium dioxide (VO&#8322;) thin films, chemical strain engineering, and ab initio optoelectronic modeling.</p>
         <div class="inst">Sapporo, Hokkaido, Japan</div>
         <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
@@ -67,14 +67,16 @@
         </button>
       </div>
 
-      <ul class="nav-menu" id="navMenu">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About <span>01</span></a></li>
-        <li><a href="research.html">Research <span>02</span></a></li>
-        <li><a href="gallery.html" class="active">Gallery <span>03</span></a></li>
-        <li><a href="publications.html">Publications <span>04</span></a></li>
-        <li><a href="contact.html">Contact <span>05</span></a></li>
-      </ul>
+      <nav aria-label="Main navigation">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About <span>01</span></a></li>
+          <li><a href="research.html">Research <span>02</span></a></li>
+          <li><a href="gallery.html" class="active" aria-current="page">Gallery <span>03</span></a></li>
+          <li><a href="publications.html">Publications <span>04</span></a></li>
+          <li><a href="contact.html">Contact <span>05</span></a></li>
+        </ul>
+      </nav>
 
       <!-- THE INTERACTIVE THERMAL STAGE -->
       <div class="telemetry-stage">
@@ -154,19 +156,19 @@
       <div class="gallery-grid">
         <div class="gallery-item">
           <div class="gallery-img">
-            <img src="images/jalcom-26.png" alt="JALLCOM 2026" onerror="this.parentElement.innerHTML='<span class=\'placeholder\'>[Image: jalcom-26.png]</span>'">
+            <img loading="lazy" decoding="async" src="images/jalcom-26.png" alt="JALLCOM 2026" onerror="this.parentElement.innerHTML='<span class=\'placeholder\'>[Image: jalcom-26.png]</span>'">
           </div>
           <div class="gallery-caption">Dopant induced variation in electronic structure, crystal structure, and electrical properties in VO&#8322;</div>
         </div>
         <div class="gallery-item">
           <div class="gallery-img">
-            <img src="images/apsus-25.png" alt="Applied Surface Science 2026" onerror="this.parentElement.innerHTML='<span class=\'placeholder\'>[Image: apsus-25.png]</span>'">
+            <img loading="lazy" decoding="async" src="images/apsus-25.png" alt="Applied Surface Science 2026" onerror="this.parentElement.innerHTML='<span class=\'placeholder\'>[Image: apsus-25.png]</span>'">
           </div>
           <div class="gallery-caption">Designing optically transparent heat-insulation coatings through chemical strain modulation</div>
         </div>
         <div class="gallery-item">
           <div class="gallery-img">
-            <img src="images/ceri-24.png" alt="Ceramics International 2024" onerror="this.parentElement.innerHTML='<span class=\'placeholder\'>[Image: ceri-24.png]</span>'">
+            <img loading="lazy" decoding="async" src="images/ceri-24.png" alt="Ceramics International 2024" onerror="this.parentElement.innerHTML='<span class=\'placeholder\'>[Image: ceri-24.png]</span>'">
           </div>
           <div class="gallery-caption">Fabricating highly stable and reliable VO&#8322; thin films via RF magnetron sputtering</div>
         </div>
@@ -184,25 +186,25 @@
       <div class="gallery-grid">
         <div class="gallery-item">
           <div class="gallery-img">
-            <img src="images/Convocation-1.jpg" alt="Graduation ceremony- June 2026" onerror="this.parentElement.innerHTML='<span class=\'placeholder\'></span>'">
+            <img loading="lazy" decoding="async" src="images/Convocation-1.jpg" alt="Graduation ceremony- June 2026" onerror="this.parentElement.innerHTML='<span class=\'placeholder\'></span>'">
           </div>
           <div class="gallery-caption">Receiving my degree during the Class of 2026 Convocation ceremony, June 2026</div>
         </div>
         <div class="gallery-item">
           <div class="gallery-img">
-            <img src="images/Convocation-2.jpg" alt="Graduation ceremony- June 2026" onerror="this.parentElement.innerHTML='<span class=\'placeholder\'></span>'">
+            <img loading="lazy" decoding="async" src="images/Convocation-2.jpg" alt="Graduation ceremony- June 2026" onerror="this.parentElement.innerHTML='<span class=\'placeholder\'></span>'">
           </div>
           <div class="gallery-caption">Celebrating graduation and officially joining the Class of 2026 alumni, June 2026</div>
         </div>
         <div class="gallery-item">
           <div class="gallery-img">
-            <img src="images/Conference-25.jpg" alt="MRSI conference at NISER, Bhubaneshwar, India, Dec 2025" onerror="this.parentElement.innerHTML='<span class=\'placeholder\'></span>'">
+            <img loading="lazy" decoding="async" src="images/Conference-25.jpg" alt="MRSI conference at NISER, Bhubaneshwar, India, Dec 2025" onerror="this.parentElement.innerHTML='<span class=\'placeholder\'></span>'">
           </div>
           <div class="gallery-caption">Attending the MRSI conference at NISER, Bhubaneshwar, India, Dec 2025</div>
         </div>
         <div class="gallery-item">
           <div class="gallery-img">
-            <img src="images/Thesis-sub.jpg" alt="Thesis submission to the supervisor" onerror="this.parentElement.innerHTML='<span class=\'placeholder\'></span>'">
+            <img loading="lazy" decoding="async" src="images/Thesis-sub.jpg" alt="Thesis submission to the supervisor" onerror="this.parentElement.innerHTML='<span class=\'placeholder\'></span>'">
           </div>
           <div class="gallery-caption">Submitting my Ph.D. thesis to my doctoral supervisor, Dr. Emila Panda, Nov 2025</div>
         </div>

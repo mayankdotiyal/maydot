@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="style.css?v=14">
 <style>
   /* About page intro: bio text on the left, photo on the right */
   .about-intro { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 48px; align-items: start; }
@@ -36,6 +36,7 @@
     .about-intro { grid-template-columns: 1fr; gap: 28px; }
     .about-photo { order: -1; max-width: 260px; }
   }
+  .timeline-card.current { grid-column: 1 / -1; border-left: 3px solid var(--accent); }
 </style>
 </head>
 <body data-phase="semiconductor">
@@ -69,7 +70,7 @@
     <div>
       <div class="identity">
         <div class="status-pill"><span class="indicator"></span> Active Researcher</div>
-        <h1>Mayank Dotiyal</h1>
+        <div class="site-name">Mayank Dotiyal</div>
         <p>Postdoctoral Researcher at the <strong>Research Institute for Electronic Science (RIES), Hokkaido University</strong>. Specializing in vanadium dioxide (VO&#8322;) thin films, chemical strain engineering, and ab initio optoelectronic modeling.</p>
         <div class="inst">Sapporo, Hokkaido, Japan</div>
         <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
@@ -81,14 +82,16 @@
         </button>
       </div>
 
-      <ul class="nav-menu" id="navMenu">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html" class="active">About <span>01</span></a></li>
-        <li><a href="research.html">Research <span>02</span></a></li>
-        <li><a href="gallery.html">Gallery <span>03</span></a></li>
-        <li><a href="publications.html">Publications <span>04</span></a></li>
-        <li><a href="contact.html">Contact <span>05</span></a></li>
-      </ul>
+      <nav aria-label="Main navigation">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active" aria-current="page">About <span>01</span></a></li>
+          <li><a href="research.html">Research <span>02</span></a></li>
+          <li><a href="gallery.html">Gallery <span>03</span></a></li>
+          <li><a href="publications.html">Publications <span>04</span></a></li>
+          <li><a href="contact.html">Contact <span>05</span></a></li>
+        </ul>
+      </nav>
 
       <!-- THE INTERACTIVE THERMAL STAGE -->
       <div class="telemetry-stage">
@@ -158,18 +161,18 @@
     <h1 class="page-title">About</h1>
     <div class="about-intro">
       <div class="about-text">
-      <p class="hero-sub">
-         I am a Postdoctoral Researcher at the Research Institute for Electronic Science (RIES), Hokkaido University,
-      working with Prof. Hiromichi Ohta. I completed my Ph.D. in Materials Engineering at Indian Institute of Technology (IIT) Gandhinagar under
-      Prof. Emila Panda, where my doctoral work focused on chemical strain-induced structural and semiconductor-to-metal
-      transitions in VO&#8322; thin films &mdash; combining RF magnetron sputtering with first-principles DFT (VASP) to
-      understand and engineer dopant-driven phase transitions. Before that, my M.Tech thesis at National Institute of Technology (NIT) Hamirpur examined
-      how surfactant chemistry controls nanoparticle size, strain, and optical defect states in Cr&#8322;O&#8323;.
-      </p>
-      <p class="hero-sub">
-        I grew up in Rishikesh, Uttarakhand, and completed my schooling at DSB International Public School, Rishikesh,
-        before moving on to engineering and materials research.
-      </p>
+        <p class="hero-sub">
+          I am a Postdoctoral Researcher at the Research Institute for Electronic Science (RIES), Hokkaido University,
+          working with Prof. Hiromichi Ohta. I completed my Ph.D. in Materials Engineering at Indian Institute of Technology (IIT) Gandhinagar under
+          Prof. Emila Panda, where my doctoral work focused on chemical strain-induced structural and semiconductor-to-metal
+          transitions in VO&#8322; thin films &mdash; combining RF magnetron sputtering with first-principles DFT (VASP) to
+          understand and engineer dopant-driven phase transitions. Before that, my M.Tech thesis at National Institute of Technology (NIT) Hamirpur examined
+          how surfactant chemistry controls nanoparticle size, strain, and optical defect states in Cr&#8322;O&#8323;.
+        </p>
+        <p class="hero-sub">
+          I grew up in Rishikesh, Uttarakhand, and completed my schooling at DSB International Public School, Rishikesh,
+          before moving on to engineering and materials research.
+        </p>
       </div>
       <figure class="about-photo">
         <img src="images/about-photo.jpg" width="900" height="1200"
@@ -183,11 +186,19 @@
         <h2>Academic Credentials &amp; Lineage</h2>
       </div>
       <div class="timeline-grid">
+        <div class="timeline-card current">
+          <span class="timeline-year">Jul 2026 &ndash; Present</span>
+          <h3>Postdoctoral Researcher</h3>
+          <div class="timeline-inst">Laboratory of Functional Thin Film Materials, Research Institute for Electronic Science (RIES), Hokkaido University, Sapporo, Japan<br>
+            Working with <a href="https://functfilm.es.hokudai.ac.jp/english/member/%E5%A4%AA%E7%94%B0-%E8%A3%95%E9%81%93/" target="_blank" rel="noopener" style="color:var(--accent); text-decoration:underline;">Prof. Hiromichi Ohta</a></div>
+          <span class="timeline-score">Current position</span>
+        </div>
+
         <div class="timeline-card">
           <span class="timeline-year">2020 &ndash; 2025</span>
           <h3>Ph.D., Materials Engineering</h3>
           <div class="timeline-inst">Indian Institute of Technology Gandhinagar, Gujarat, India<br>
-            Advised by <a href="https://sites.google.com/iitgn.ac.in/otfl/team?authuser=0" target="_blank" rel="noopener" style="color:var(--accent); text-decoration:underline;">Prof. Emila Panda</a></div>
+            Advised by <a href="https://sites.google.com/iitgn.ac.in/otfl/team" target="_blank" rel="noopener" style="color:var(--accent); text-decoration:underline;">Prof. Emila Panda</a></div>
           <span class="timeline-score">CPI: 9.55 / 10</span>
         </div>
 
@@ -198,10 +209,11 @@
             Advised by <a href="https://portfolios.nith.ac.in/index.php?/nith/dr-vikram-verma354" target="_blank" rel="noopener" style="color:var(--accent); text-decoration:underline;">Prof. Vikram Verma</a></div>
           <span class="timeline-score">CPI: 8.68 / 10</span>
         </div>
+
         <div class="timeline-card">
           <span class="timeline-year">2013 &ndash; 2017</span>
           <h3>B.Tech., Mechanical Engineering</h3>
-          <div class="timeline-inst">Lovely Professional University, Punjab</div>
+          <div class="timeline-inst">Lovely Professional University, Punjab, India</div>
           <span class="timeline-score">CPI: 9.21 / 10</span>
         </div>
       </div>

@@ -22,7 +22,55 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=14">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mayank Dotiyal",
+  "jobTitle": "Postdoctoral Researcher",
+  "description": "Materials researcher working on vanadium dioxide (VO2) thin films, chemical strain engineering and first-principles modeling.",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "Research Institute for Electronic Science (RIES), Hokkaido University",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Sapporo",
+      "addressRegion": "Hokkaido",
+      "addressCountry": "JP"
+    }
+  },
+  "alumniOf": [
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Indian Institute of Technology Gandhinagar"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "National Institute of Technology Hamirpur"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Lovely Professional University"
+    }
+  ],
+  "knowsAbout": [
+    "Vanadium dioxide thin films",
+    "Thermochromic smart windows",
+    "Chemical strain engineering",
+    "Density functional theory",
+    "Magnetron sputtering",
+    "Metal-organic framework thin films"
+  ],
+  "sameAs": [
+    "https://orcid.org/0000-0002-0591-4966",
+    "https://scholar.google.com/citations?user=yLHQRygAAAAJ",
+    "https://www.linkedin.com/in/mayank-dotiyal/",
+    "https://www.researchgate.net/profile/Mayank-Dotiyal-2",
+    "https://dotiyalmayank.carrd.co/"
+  ]
+}
+</script>
 </head>
 <body data-phase="semiconductor">
 <script>
@@ -55,7 +103,7 @@
     <div>
       <div class="identity">
         <div class="status-pill"><span class="indicator"></span> Active Researcher</div>
-        <h1>Mayank Dotiyal</h1>
+        <div class="site-name">Mayank Dotiyal</div>
         <p>Postdoctoral Researcher at the <strong>Research Institute for Electronic Science (RIES), Hokkaido University</strong>. Specializing in vanadium dioxide (VO&#8322;) thin films, chemical strain engineering, and ab initio optoelectronic modeling.</p>
         <div class="inst">Sapporo, Hokkaido, Japan</div>
         <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
@@ -67,14 +115,16 @@
         </button>
       </div>
 
-      <ul class="nav-menu" id="navMenu">
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="about.html">About <span>01</span></a></li>
-        <li><a href="research.html">Research <span>02</span></a></li>
-        <li><a href="gallery.html">Gallery <span>03</span></a></li>
-        <li><a href="publications.html">Publications <span>04</span></a></li>
-        <li><a href="contact.html">Contact <span>05</span></a></li>
-      </ul>
+      <nav aria-label="Main navigation">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="about.html">About <span>01</span></a></li>
+          <li><a href="research.html">Research <span>02</span></a></li>
+          <li><a href="gallery.html">Gallery <span>03</span></a></li>
+          <li><a href="publications.html">Publications <span>04</span></a></li>
+          <li><a href="contact.html">Contact <span>05</span></a></li>
+        </ul>
+      </nav>
 
       <!-- THE INTERACTIVE THERMAL STAGE -->
       <div class="telemetry-stage">
@@ -140,21 +190,17 @@
   <!-- MAIN SCROLLING CANVAS -->
   <main class="main-canvas">
 
-    <div class="hero-statement">
+    <h1 class="hero-statement">
       Engineering the atomic lattice of <span>vanadium dioxide (VO&#8322;) thin films</span> &mdash; modulating chemical strain and dopant chemistry to tune the semiconductor&ndash;to&ndash;metal transition for energy-efficient smart windows.
-    </div>
+    </h1>
     <p class="hero-sub">
-      Working in the laboratory of <a href="https://sites.google.com/view/ries-functfilm-hokudai/members/pi-hiromichi-ohta?authuser=0/" target="_blank" rel="noopener">Prof. Hiromichi Ohta</a> at RIES, Hokkaido University. My research bridges RF magnetron sputtering with first-principles Density Functional Theory (DFT) utilizing VASP and Quantum ESPRESSO to correlate synthesis conditions with structure, defects, and functional properties in inorganic oxide systems.
+      Working in the laboratory of <a href="https://functfilm.es.hokudai.ac.jp/english/member/%E5%A4%AA%E7%94%B0-%E8%A3%95%E9%81%93/" target="_blank" rel="noopener">Prof. Hiromichi Ohta</a> at RIES, Hokkaido University. My research bridges RF magnetron sputtering with first-principles Density Functional Theory (DFT) utilizing VASP and Quantum ESPRESSO to correlate synthesis conditions with structure, defects, and functional properties in inorganic oxide systems.
     </p>
 
     <div class="kpi-grid">
       <div class="kpi-card">
         <div class="kpi-value">10</div>
         <div class="kpi-label">Journal Articles</div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-value">2</div>
-        <div class="kpi-label">Book Chapters/Conference Proceedings</div>
       </div>
       <div class="kpi-card">
         <div class="kpi-value">3</div>
@@ -176,6 +222,23 @@
       <a class="cta-btn" href="contact.html">Get in Touch</a>
     </div>
 
+    <div class="page-nav">
+      <div class="page-nav-slot prev-slot">
+        
+      </div>
+      <div class="page-nav-slot next">
+        <a href="about.html" class="page-nav-link next">
+        <span class="page-nav-arrow">&rarr;</span>
+        <span class="page-nav-text">
+          <span class="page-nav-kicker">Continue</span>
+          <span class="page-nav-name">About</span>
+        </span>
+      </a>
+      </div>
+    </div>
+
+  </main>
+</div>
 
 <script src="script.js?v=11"></script>
 </body>

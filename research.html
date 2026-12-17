@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=13">
+<link rel="stylesheet" href="style.css?v=14">
 <style>
   /* Phones and tablets: the research cards stack in one full-width column */
   @media (max-width: 1024px) {
@@ -67,7 +67,7 @@
     <div>
       <div class="identity">
         <div class="status-pill"><span class="indicator"></span> Active Researcher</div>
-        <h1>Mayank Dotiyal</h1>
+        <div class="site-name">Mayank Dotiyal</div>
         <p>Postdoctoral Researcher at the <strong>Research Institute for Electronic Science (RIES), Hokkaido University</strong>. Specializing in vanadium dioxide (VO&#8322;) thin films, chemical strain engineering, and ab initio optoelectronic modeling.</p>
         <div class="inst">Sapporo, Hokkaido, Japan</div>
         <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
@@ -79,14 +79,16 @@
         </button>
       </div>
 
-      <ul class="nav-menu" id="navMenu">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About <span>01</span></a></li>
-        <li><a href="research.html" class="active">Research <span>02</span></a></li>
-        <li><a href="gallery.html">Gallery <span>03</span></a></li>
-        <li><a href="publications.html">Publications <span>04</span></a></li>
-        <li><a href="contact.html">Contact <span>05</span></a></li>
-      </ul>
+      <nav aria-label="Main navigation">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About <span>01</span></a></li>
+          <li><a href="research.html" class="active" aria-current="page">Research <span>02</span></a></li>
+          <li><a href="gallery.html">Gallery <span>03</span></a></li>
+          <li><a href="publications.html">Publications <span>04</span></a></li>
+          <li><a href="contact.html">Contact <span>05</span></a></li>
+        </ul>
+      </nav>
 
       <!-- THE INTERACTIVE THERMAL STAGE -->
       <div class="telemetry-stage">

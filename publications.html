@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=14">
 </head>
 <body data-phase="semiconductor">
 <script>
@@ -55,7 +55,7 @@
     <div>
       <div class="identity">
         <div class="status-pill"><span class="indicator"></span> Active Researcher</div>
-        <h1>Mayank Dotiyal</h1>
+        <div class="site-name">Mayank Dotiyal</div>
         <p>Postdoctoral Researcher at the <strong>Research Institute for Electronic Science (RIES), Hokkaido University</strong>. Specializing in vanadium dioxide (VO&#8322;) thin films, chemical strain engineering, and ab initio optoelectronic modeling.</p>
         <div class="inst">Sapporo, Hokkaido, Japan</div>
         <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
@@ -67,14 +67,16 @@
         </button>
       </div>
 
-      <ul class="nav-menu" id="navMenu">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About <span>01</span></a></li>
-        <li><a href="research.html">Research <span>02</span></a></li>
-        <li><a href="gallery.html">Gallery <span>03</span></a></li>
-        <li><a href="publications.html" class="active">Publications <span>04</span></a></li>
-        <li><a href="contact.html">Contact <span>05</span></a></li>
-      </ul>
+      <nav aria-label="Main navigation">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About <span>01</span></a></li>
+          <li><a href="research.html">Research <span>02</span></a></li>
+          <li><a href="gallery.html">Gallery <span>03</span></a></li>
+          <li><a href="publications.html" class="active" aria-current="page">Publications <span>04</span></a></li>
+          <li><a href="contact.html">Contact <span>05</span></a></li>
+        </ul>
+      </nav>
 
       <!-- THE INTERACTIVE THERMAL STAGE -->
       <div class="telemetry-stage">
@@ -143,7 +145,7 @@
     <span class="eyebrow">Scholarly Output</span>
     <h1 class="page-title">Publications &amp; Patents</h1>
     <p class="hero-sub">
-      Peer-reviewed journal articles, conference proceedings, a book chapter, and filed patents.
+      Peer-reviewed journal articles, conference proceedings, book chapters, and filed patents.
     </p>
 
     <section id="publications">
@@ -185,6 +187,7 @@
           </div>
           <a href="https://doi.org/10.1016/j.jallcom.2026.189095" target="_blank" rel="noopener" class="doi-btn">DOI &#8599;</a>
         </div>
+      </div>
 
       <div class="year-heading">2025</div>
       <div class="pub-list">
@@ -197,7 +200,6 @@
           </div>
           <a href="https://doi.org/10.1016/j.apsusc.2025.164660" target="_blank" rel="noopener" class="doi-btn">DOI &#8599;</a>
         </div>
-      </div>
 
         <div class="pub-card">
           <div class="pub-main">
@@ -283,36 +285,6 @@
       <div class="hidden-section">
       <div class="pub-group-title">In Progress</div>
       <div class="pub-list">
-        <div class="pub-card">
-          <div class="pub-main">
-            <span class="year"><span class="status-dot status-rev"></span> Submitted &middot; Under Review</span>
-            <h4>Adsorption-Induced Transformation of a 2D Cu-MOF into a Mn-Integrated Catalytic Nanonetwork for Circular Pollutant Valorisation</h4>
-            <div class="authors">Prathmesh Bhadane, Ramesh Gayathri, <strong class="me">Mayank Dotiyal</strong>, Abhijit Chhotray, Iuliia Mikulska, Superb Misra, Deepti Kalsi, Swaroop Chakraborty</div>
-            <div class="venue">Submitted for peer review</div>
-          </div>
-          <span class="doi-btn static">Under Review</span>
-        </div>
-
-        <div class="pub-card">
-          <div class="pub-main">
-            <span class="year"><span class="status-dot status-rev"></span> Submitted &middot; Under Review</span>
-            <h4>Sustainable substrate-fed regenerative growth of metal-organic framework thin film</h4>
-            <div class="authors">Prateek Goyal, Biraj K Satpathy, Sree Harsha Bharadwaj, Rakesh Behera, <strong class="me">Mayank Dotiyal</strong>, Abira Rashid, Raghavan Ranganathan, Swaroop Chakraborty, Superb Misra</div>
-            <div class="venue">Submitted for peer review</div>
-          </div>
-          <span class="doi-btn static">Under Review</span>
-        </div>
-
-        <div class="pub-card">
-          <div class="pub-main">
-            <span class="year"><span class="status-dot status-prep"></span> In Preparation</span>
-            <h4>Thermodynamics of strain-engineered VO&#8322; overgrowth</h4>
-            <div class="authors">Krishna Manwani, <strong class="me">Mayank Dotiyal</strong>, Emila Panda</div>
-            <div class="venue">Manuscript in preparation</div>
-          </div>
-          <span class="doi-btn static">In Prep</span>
-        </div>
-
         <div class="pub-card">
           <div class="pub-main">
             <span class="year"><span class="status-dot status-prep"></span> In Preparation</span>

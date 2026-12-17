@@ -98,7 +98,7 @@
     box-shadow: 0 0 8px var(--accent);
   }
 
-  .identity h1 {
+  .identity .site-name {
     font-family: var(--font-heading); font-size: 32px; font-weight: 700;
     line-height: 1.1; letter-spacing: -0.5px; margin-bottom: 12px;
   }
@@ -483,7 +483,7 @@
     .sidebar .telemetry-stage, .sidebar .sidebar-footer { display: none; }
     .identity { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-right: 140px; }
     .identity .status-pill, .identity p, .identity .inst { display: none; }
-    .identity h1 { font-size: 20px; margin: 0; letter-spacing: -0.3px; }
+    .identity .site-name { font-size: 20px; margin: 0; letter-spacing: -0.3px; }
     .menu-btn {
       display: inline-flex; align-items: center; gap: 8px;
       height: 38px; padding: 0 14px; border-radius: 19px; flex: 0 0 auto;
